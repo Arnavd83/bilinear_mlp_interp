@@ -4,6 +4,9 @@ sae/__pycache__
 image/__pycache__
 toy/__pycache__
 data/*
+exercises/data/
+tutorials/data/
+*.pt
 .vscode/*src/bilinear_decomposition.egg-info/
 
 __pycache__/
